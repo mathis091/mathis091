@@ -1,6 +1,6 @@
 ## Hi, I'm Mathis 👋
 
-Third-year student at **Epitech Montpellier** (Bachelor, class of 2028), focused on **cybersecurity**.
+Second-year student at **Epitech Montpellier** (Bachelor, class of 2028), focused on **cybersecurity**.
 
 I like understanding how systems break and how to catch it when they do: web exploitation, Linux privilege escalation, OSINT, detection engineering, and lately the security of LLM-based agents.
 
